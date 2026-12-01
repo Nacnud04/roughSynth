@@ -3,11 +3,14 @@ message: "If you use this tool, please cite it using the metadata in this file."
 title: "roughSynth"
 abstract: "A Python package for generating rough, self-affine surfaces and evaluating surface statistics."
 type: software
-date-released: "2026-12-01"
 authors:
-  - name: "Duncan Byrne"
-    orcid: https://orcid.org/0009-0006-7175-9462
-  - name: "Christopher Barbarie"
-    orcid: https://orcid.org/0009-0006-2586-3592
+  - given-names: "Duncan"
+    family-names: "Byrne"
+    orcid: "https://orcid.org/0009-0006-7175-9462"
+  - given-names: "Christopher"
+    family-names: "Barbarie"
+    orcid: "https://orcid.org/0009-0006-2586-3592"
+version: "0.2"
+date-released: "2026-12-01"
 repository-code: "https://github.com/Nacnud04/roughSynth"
 url: "https://github.com/Nacnud04/roughSynth"
