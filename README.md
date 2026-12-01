@@ -8,6 +8,12 @@ Run the command:
 
 `pip install git+https://github.com/Nacnud04/roughSynth.git`
 
+## Citation
+
+If you use `roughSynth` in your work, please cite it using the citation information in [`CITATION.cff`](CITATION.cff).
+
+On GitHub, select **Cite this repository** in the repository sidebar to copy a citation in APA or BibTeX format.
+
 ## Usage
 
 Here is how to generate and export a surface. Note that the __dimensionless embedding parameter__ must be carefully chosen.
